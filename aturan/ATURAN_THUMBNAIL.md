@@ -23,3 +23,4 @@ Claude memilih sendiri gaya thumbnail setiap episode, tanpa perlu diminta. Thumb
 |---|---|---|
 | 27 Des | POV: Gaji 3 Juta, Tapi Punya 1M | 1 |
 | 30 Des | Beli Rumah Tanpa KPR: Mustahil atau Cuma Soal Waktu? | utama 2 (Angka raksasa), alternatif 1 dan 3 |
+| 31 Des | Shorts: Hitungan jujur: berapa tahun sampai bisa beli rumah cash? | 4 (Close-up ekspresi) |
