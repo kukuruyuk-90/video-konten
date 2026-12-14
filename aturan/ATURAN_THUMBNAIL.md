@@ -24,6 +24,14 @@ Claude memilih sendiri gaya thumbnail setiap episode, tanpa perlu diminta. Thumb
 | 27 Des | POV: Gaji 3 Juta, Tapi Punya 1M | 1 |
 | 30 Des | Beli Rumah Tanpa KPR: Mustahil atau Cuma Soal Waktu? | utama 2 (Angka raksasa), alternatif 1 dan 3 |
 | 31 Des | Shorts: Hitungan jujur: berapa tahun sampai bisa beli rumah cash? | 4 (Close-up ekspresi) |
+| 16 Des (19.00) | Shorts: Passive income itu nggak gratis. Harga ketiganya paling sering diabaikan… | 6 (Minimalis objek) |
+| 18 Des (19.00) | Shorts: Jajan 15 ribu sehari, setahun habis segini | 2 (Angka raksasa) |
+| 20 Des (19.00) | Shorts: Bonus akhir tahun cair? Jangan habiskan sebelum ini | 5 (Pilihan) |
+| 23 Des (19.00) | Shorts: Emas, Reksadana, Saham. Mana yang Cuannya Besar? | 1 (Judul + tokoh) |
+| 25 Des (19.00) | Shorts: Nabung dulu atau investasi dulu? Urutannya begini | 4 (Close-up ekspresi) |
+| 27 Des (19.00) | Shorts: 3 hal yang bikin target 1 miliar gagal di tengah jalan | 2 (Angka raksasa) |
+| 30 Des (19.00) | Shorts: Ngontrak itu buang uang? Belum tentu | 3 (Versus: Sewa vs Bunga KPR) |
+| 1 Jan | Sisihkan 500 Ribu Sebulan Mulai Sekarang, 20 Tahun Lagi Jadi Segini | utama 3 (Versus: Cuma disimpan vs Diinvestasikan), alternatif 1 (POV) dan 3 (Versus: Mulai sekarang vs Telat 5 tahun) |
 
 ## Catatan revisi
 - Saat thumbnail lama direvisi, teks judul thumbnail TIDAK diubah (kata-kata sama persis). Yang diubah hanya visualnya: gaya, tata letak, warna, dan ilustrasi.

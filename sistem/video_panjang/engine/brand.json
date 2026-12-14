@@ -1,0 +1,50 @@
+{
+  "name": "JAGO INVEST",
+  "colors": {
+    "ink": "#2B2A33",
+    "text": "#2E2B28",
+    "muted": "#7A7368",
+    "blue": "#2563EA",
+    "yellow": "#FDD241",
+    "gold": "#E0A43C",
+    "green": "#5E9B6D",
+    "teal": "#4E9A7F",
+    "red": "#D2554A",
+    "orange": "#E8894B",
+    "navy": "#38435E",
+    "cream": "#F5EFE3"
+  },
+  "backgrounds": {
+    "cream": "#EFEBE2",
+    "mint": "#E8F2EA",
+    "night": "#2A2E3D",
+    "navy": "#272B45",
+    "pink": "#F5E9EA",
+    "sky": "#E3ECF3",
+    "peach": "#F6E7D6",
+    "sand": "#EADFCB",
+    "lavender": "#ECE8F3",
+    "white": "#F7F5F0"
+  },
+  "caption": {
+    "fill": "#FFFFFF",
+    "active": "#FDD241"
+  },
+  "short": {
+    "brand_label": true,
+    "caption": { "size": 80, "y": 0.79 }
+  },
+  "long": {
+    "brand_label": true,
+    "disclaimer": "Ilustrasi edukatif, bukan saran investasi",
+    "caption": { "size": 84, "y": 0.875 }
+  },
+  "boil": 3.2,
+  "voice": {
+    "provider": "auto",
+    "elevenlabs_voice_id": "",
+    "elevenlabs_model": "eleven_multilingual_v2",
+    "edge_voice": "id-ID-ArdiNeural",
+    "edge_rate": "+5%"
+  }
+}

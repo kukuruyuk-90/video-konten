@@ -1,0 +1,231 @@
+{
+  "title": "Gaji UMR, Tapi Diam-diam Punya Rp1 Miliar",
+  "slug": "contoh-gaji-umr",
+  "youtube": {
+    "title": "POV: Gajimu Biasa Saja, Tapi Diam-diam Punya Rp1 Miliar",
+    "description": "Bagaimana orang bergaji UMR bisa punya aset Rp1 miliar dalam 15 tahun? Bukan sulap, tapi kebiasaan kecil yang konsisten.\n\nIlustrasi edukatif, bukan saran investasi.\n\n#JagoInvest #KeuanganPribadi #Investasi",
+    "tags": ["gaji umr", "investasi pemula", "bunga majemuk", "keuangan pribadi", "jago invest"],
+    "short_title": "POV: Umur 35 Tahun, Tapi Belum Punya Apa-apa? #shorts",
+    "short_description": "Hidup bukan lomba. Versi lengkapnya ada di YouTube Jago Invest. #shorts",
+    "thumb_heading": "Gaji UMR,",
+    "thumb_box": "Tapi diam-diam\npunya Rp. 1M"
+  },
+  "thumbnail": {
+    "long": {
+      "bg": "cream",
+      "elements": [
+        { "type": "title_box", "x": 50, "y": 250, "w": 1060, "heading": "Gaji UMR,", "box": "Tapi diam-diam\npunya Rp. 1M", "headingSize": 168, "boxSize": 124, "fit": true, "inset": 26 },
+        { "type": "spotlight", "x": 1500, "y": 620, "r": 380 },
+        { "type": "coins", "x": 1690, "y": 990, "scale": 1.3, "stacks": 3, "heights": [6, 9, 5] },
+        { "type": "person", "x": 1420, "y": 1000, "scale": 1.75, "mood": "grin", "pose": "arms_up" },
+        { "type": "pill", "x": 1480, "y": 150, "text": "Rp1.000.000.000", "color": "#FDD241", "textColor": "#2B2A33", "size": 46 }
+      ]
+    },
+    "short": {
+      "bg": "cream",
+      "elements": [
+        { "type": "title_box", "x": 40, "y": 470, "w": 1000, "heading": "POV : Umur 35 Tahun,", "box": "Tapi Belum Punya\nApa-apa?", "headingSize": 84, "boxSize": 106, "inset": 22 },
+        { "type": "floor", "y": 1600, "color": "#D9C7AE" },
+        { "type": "bed", "x": 600, "y": 1640, "scale": 1.2 },
+        { "type": "person", "x": 560, "y": 1660, "scale": 1.25, "mood": "sad", "pose": "sit" },
+        { "type": "pill", "x": 300, "y": 1080, "text": "Saldo: Rp0", "color": "#fff", "textColor": "#D2554A", "size": 40 },
+        { "type": "bubble", "x": 790, "y": 1130, "w": 340, "kind": "thought", "text": "Aku kapan?", "size": 34 }
+      ]
+    }
+  },
+  "short": {
+    "scenes": [
+      {
+        "narration": "POV: umur tiga puluh lima tahun, tapi belum punya apa-apa.",
+        "elements": [
+          { "type": "title_box", "x": 40, "y": 430, "w": 1000, "heading": "POV : Umur 35 Tahun,", "box": "Tapi Belum Punya Apa-apa?", "headingSize": 82, "boxSize": 100, "in": "none", "steps": [0.1, "@tapi"] },
+          { "type": "person", "x": 540, "y": 1380, "scale": 1.15, "mood": "worried", "pose": "hold_phone", "at": 0.4, "in": "up" }
+        ]
+      },
+      {
+        "narration": "Hari ini, kamu genap tiga puluh lima tahun.",
+        "elements": [
+          { "type": "calendar", "x": 540, "y": 800, "scale": 1.7, "header": "HARI INI", "value": "35", "count": [17, 35], "in": "pop", "countDur": 1.6, "pulseAt": "@lima/end" }
+        ]
+      },
+      {
+        "narration": "Grup alumni lagi ramai. Ada yang pamer foto rumah baru. Ada yang baru dipromosikan jadi manajer.",
+        "elements": [
+          { "type": "phone", "x": 540, "y": 790, "scale": 1.55, "title": "Alumni SMA", "subtitle": "126 anggota", "in": "up",
+            "messages": [
+              { "name": "Dimas", "text": "Alhamdulillah, rumah baru!", "image": "house" },
+              { "name": "Rina", "color": "#C0453B", "text": "Resmi jadi manajer mulai bulan ini. Bismillah!" }
+            ],
+            "steps": ["@foto", "@dipromosikan"] }
+        ]
+      },
+      {
+        "narration": "Malamnya kamu termenung. Umur tiga puluh lima, dan aku belum punya apa-apa.",
+        "bg": "sand",
+        "elements": [
+          { "type": "floor", "y": 1120, "color": "#BFA58A", "in": "none" },
+          { "type": "window", "x": 760, "y": 520, "scale": 0.95, "sky": "sunset", "curtains": true, "city": false, "in": "fade" },
+          { "type": "bed", "x": 560, "y": 1270, "scale": 1.05, "in": "fade" },
+          { "type": "person", "x": 520, "y": 1300, "scale": 1.15, "mood": "sad", "pose": "sit", "in": "fade" },
+          { "type": "bubble", "x": 380, "y": 470, "w": 380, "kind": "thought", "text": "Umur 35... dan aku belum punya apa-apa", "size": 30, "typing": true, "at": "@umur", "in": "type", "inDur": 2.2 }
+        ]
+      },
+      {
+        "narration": "Tanpa sadar, kamu membandingkan bab tiga hidupmu, dengan bab dua puluh hidup orang lain.",
+        "elements": [
+          { "type": "text", "x": 540, "y": 330, "text": "Tanpa sadar, kamu\nmembandingkan...", "size": 52, "weight": 700, "in": "fade" },
+          { "type": "book", "x": 260, "y": 780, "label": "Bab", "number": "3", "caption": "Hidupmu", "at": "@tiga", "in": "pop", "scale": 1.15 },
+          { "type": "text", "x": 540, "y": 760, "text": "vs", "size": 60, "color": "#E0A43C", "at": "@dengan", "in": "pop" },
+          { "type": "book", "x": 820, "y": 780, "label": "Bab", "number": "20", "color": "#8FBF7A", "caption": "Hidup orang lain", "at": "@dua puluh", "in": "pop", "scale": 1.15 }
+        ]
+      },
+      {
+        "narration": "Padahal hidup lebih mirip perjalanan. Tiap orang punya rute, beban, dan jam berangkat yang berbeda.",
+        "elements": [
+          { "type": "landscape", "in": "draw", "inDur": 0.01, "drawDur": 2.2, "boil": true },
+          { "type": "text", "x": 540, "y": 330, "text": "Hidup lebih mirip\n*perjalanan*.", "size": 60, "weight": 800, "in": "fade", "accent": "#D9A441" },
+          { "type": "person", "x": 330, "y": 1530, "scale": 0.45, "shirt": "#E8894B", "walk": true, "at": 0.6, "move": [{ "to": [610, 1320], "at": 0.8, "dur": 6 }] },
+          { "type": "person", "x": 700, "y": 1230, "scale": 0.38, "shirt": "#4E9A7F", "walk": true, "at": 0.8, "move": [{ "to": [520, 1120], "at": 1, "dur": 6 }] },
+          { "type": "pill", "x": 230, "y": 1420, "text": "Rute", "at": "@rute", "size": 34 },
+          { "type": "pill", "x": 830, "y": 1340, "text": "Beban", "at": "@beban", "size": 34 },
+          { "type": "pill", "x": 300, "y": 1140, "text": "Jam berangkat", "at": "@jam", "size": 34 }
+        ]
+      },
+      {
+        "narration": "Satu langkah kecil setiap hari, lebih berarti daripada seribu rencana besar yang tidak pernah dimulai.",
+        "bg": "peach",
+        "elements": [
+          { "type": "text", "x": 540, "y": 330, "text": "1 langkah kecil\nsetiap hari", "size": 62, "weight": 800, "color": "#4E9A7F", "in": "up" },
+          { "type": "card", "x": 540, "y": 640, "w": 560, "title": "lebih berarti dari", "value": "~~1.000 rencana besar~~", "valueSize": 40, "color": "#C0453B", "at": "@seribu", "in": "pop" },
+          { "type": "icon", "name": "footprints", "x": 540, "y": 1080, "size": 260, "at": "@langkah", "in": "up" }
+        ]
+      },
+      {
+        "narration": "Terlambat? Tidak. Kamu punya hari ini. Dan itu cukup untuk memulai.",
+        "bg": "sky",
+        "elements": [
+          { "type": "skyline", "y": 1920, "min": 300, "var": 380, "stepEvery": 0.08, "in": "none" },
+          { "type": "text", "x": 540, "y": 300, "text": "Tidak.", "size": 66, "weight": 800, "at": "@tidak", "in": "pop" },
+          { "type": "text", "x": 540, "y": 400, "text": "Kamu punya *hari ini*.", "size": 56, "weight": 800, "accent": "#2563EA", "at": "@kamu", "in": "fade" },
+          { "type": "text", "x": 540, "y": 480, "text": "Cukup untuk memulai.", "size": 40, "weight": 700, "color": "#7A7368", "at": "@cukup", "in": "fade" },
+          { "type": "spotlight", "x": 540, "y": 1000, "r": 260, "at": "@hari", "in": "pop", "loop": "pulse" },
+          { "type": "person", "x": 540, "y": 1280, "scale": 1.15, "mood": "grin", "pose": "arms_up", "at": "@cukup", "in": "up" }
+        ]
+      },
+      {
+        "narration": "Follow Jago Invest untuk konten seperti ini.",
+        "elements": [
+          { "type": "endcard", "x": 540, "y": 860, "text": "Follow untuk konten seperti ini", "sub": "Versi lengkapnya ada di YouTube", "in": "pop" }
+        ]
+      }
+    ]
+  },
+  "long": {
+    "scenes": [
+      {
+        "narration": "Di kantor, temanmu baru saja ganti ponsel. Yang lain baru pulang liburan.",
+        "bg": "sand",
+        "elements": [
+          { "type": "floor", "style": "wainscot", "y": 760, "in": "none" },
+          { "type": "window", "x": 360, "y": 230, "w": 300, "h": 200, "in": "none" },
+          { "type": "window", "x": 1560, "y": 230, "w": 300, "h": 200, "in": "none" },
+          { "type": "clock", "x": 960, "y": 150, "in": "none" },
+          { "type": "desk", "x": 420, "y": 900, "w": 380, "in": "none" },
+          { "type": "desk", "x": 1020, "y": 900, "w": 380, "in": "none" },
+          { "type": "desk", "x": 1580, "y": 900, "w": 380, "in": "none" },
+          { "type": "plant", "x": 1120, "y": 735, "scale": 0.55, "in": "none" },
+          { "type": "laptop", "x": 1660, "y": 735, "scale": 0.8, "in": "none" },
+          { "type": "person", "x": 330, "y": 1060, "scale": 0.85, "shirt": "#E58FA6", "hairStyle": "bun", "mood": "grin", "pose": "hold_phone", "in": "none" },
+          { "type": "person", "x": 960, "y": 1060, "scale": 0.85, "shirt": "#4E9A7F", "glasses": true, "mood": "happy", "in": "none" },
+          { "type": "person", "x": 1500, "y": 1060, "scale": 0.85, "shirt": "#E9C24E", "mood": "happy", "pose": "wave", "in": "none" },
+          { "type": "bubble", "kind": "speech", "x": 360, "y": 560, "w": 250, "h": 90, "text": "Ponsel baru!", "size": 30, "at": "@ponsel" },
+          { "type": "bubble", "kind": "speech", "x": 1560, "y": 560, "w": 280, "h": 90, "text": "Baru dari Bali!", "size": 30, "at": "@liburan" }
+        ]
+      },
+      {
+        "narration": "Tapi tidak ada yang tahu, kamu diam-diam punya aset satu miliar rupiah.",
+        "bg": "night",
+        "elements": [
+          { "type": "circle", "x": 960, "y": 560, "r": 420, "color": "#33376F", "inner": "#2C2F61", "in": "fade" },
+          { "type": "text", "x": 960, "y": 140, "text": "Tidak ada yang tahu", "size": 50, "weight": 600, "color": "#C9CBEA", "in": "fade" },
+          { "type": "text", "x": 960, "y": 280, "text": "Rp1.000.000.000", "count": [0, 1000000000, "Rp"], "countDur": 2.2, "display": true, "weight": 900, "size": 150, "color": "#E9B949", "glow": "rgba(233,185,73,.45)", "at": "@aset", "in": "zoom", "boil": true },
+          { "type": "person", "x": 960, "y": 1100, "scale": 1.05, "mood": "happy", "in": "up", "at": 0.3 },
+          { "type": "coin", "x": 1250, "y": 0, "loop": "fall", "speed": 230, "at": "@miliar", "in": "fade" },
+          { "type": "coin", "x": 1560, "y": 0, "loop": "fall", "speed": 300, "at": "@miliar", "in": "fade" },
+          { "type": "coin", "x": 1420, "y": 0, "loop": "fall", "speed": 260, "at": "@rupiah", "in": "fade" },
+          { "type": "coin", "x": 560, "y": 0, "loop": "fall", "speed": 280, "at": "@rupiah", "in": "fade" }
+        ]
+      },
+      {
+        "narration": "Lima belas tahun lalu, kamu berumur dua puluh empat. Baru masuk kantor, dengan gaji UMR.",
+        "bg": "sky",
+        "elements": [
+          { "type": "floor", "style": "road", "y": 900, "in": "none" },
+          { "type": "cloud", "x": 300, "y": 160, "loop": "float", "in": "fade" },
+          { "type": "cloud", "x": 1600, "y": 220, "scale": 0.8, "loop": "float", "in": "fade" },
+          { "type": "building", "x": 1100, "y": 925, "w": 520, "h": 700, "floors": 5, "label": "KANTOR", "in": "up" },
+          { "type": "pill", "x": 1100, "y": 180, "text": "15 TAHUN LALU", "color": "#E8894B", "size": 34, "at": 0.2 },
+          { "type": "person", "x": -120, "y": 1010, "scale": 0.85, "walk": true, "mood": "happy", "in": "none", "move": [{ "to": [560, 1010], "at": 0.3, "dur": 3.2, "ease": "lin" }] },
+          { "type": "text", "x": 560, "y": 560, "text": "24 tahun", "size": 40, "weight": 800, "at": "@dua puluh" },
+          { "type": "pill", "x": 560, "y": 470, "text": "Gaji UMR", "color": "#4E9A7F", "size": 32, "at": "@umr" }
+        ]
+      },
+      {
+        "narration": "Setiap tanggal dua puluh lima, gajimu lima juta. Satu setengah juta langsung kamu sisihkan. Sisanya, tiga setengah juta, untuk hidup.",
+        "bg": "mint",
+        "elements": [
+          { "type": "calendar", "x": 255, "y": 290, "header": "GAJIAN", "value": "25", "color": "#5E9B6D", "in": "pop" },
+          { "type": "bar_split", "x": 1020, "y": 260, "w": 1000, "title": "Gaji Rp5.000.000", "at": "@lima juta",
+            "segments": [{ "label": "Rp1,5 jt", "value": 1.5, "color": "#5E9B6D" }, { "label": "Rp3,5 jt", "value": 3.5, "color": "#C9D4DF", "textColor": "#4C6E9E" }],
+            "steps": ["@lima juta", "@satu setengah", "@sisanya"] },
+          { "type": "person", "x": 400, "y": 1070, "scale": 0.9, "mood": "happy", "in": "up" },
+          { "type": "icon", "name": "piggy", "x": 680, "y": 640, "size": 170, "at": "@sisihkan", "in": "pop", "loop": "bob" }
+        ]
+      },
+      {
+        "narration": "Awalnya terasa berat. Kopi susu, ojek online, flash sale... godaan kecil ada di mana-mana.",
+        "bg": "navy",
+        "elements": [
+          { "type": "window", "x": 290, "y": 230, "w": 300, "h": 230, "sky": "night", "in": "none" },
+          { "type": "person", "x": 360, "y": 1070, "scale": 0.95, "mood": "worried", "pose": "think", "in": "up" },
+          { "type": "rows", "x": 1210, "y": 520, "w": 640, "title": "MUTASI REKENING", "in": "up",
+            "items": [{ "label": "Kopi susu", "value": "-35.000" }, { "label": "Ojek online", "value": "-18.000" }, { "label": "Flash sale", "value": "-129.000" }, { "label": "Top up game", "value": "-50.000" }, { "label": "Langganan streaming", "value": "-65.000" }, { "label": "Camilan", "value": "-22.000" }],
+            "steps": ["@kopi", "@ojek", "@flash", "@godaan", "@godaan+0.3", "@godaan+0.6"] },
+          { "type": "pill", "x": 1210, "y": 800, "text": "Puluhan pembelian kecil", "color": "#D2554A", "size": 28, "at": "@mana" }
+        ]
+      },
+      {
+        "narration": "Tapi bunga majemuk bekerja diam-diam. Kecil di awal, lalu makin cepat membesar.",
+        "bg": "cream",
+        "disclaimer": true,
+        "elements": [
+          { "type": "text", "x": 960, "y": 130, "text": "BUNGA MAJEMUK", "size": 64, "weight": 900, "display": true, "color": "#3F63A8", "in": "pop" },
+          { "type": "line_chart", "x": 960, "y": 600, "w": 1300, "h": 640, "title": "Nilai portofolio", "in": "up", "drawDelay": 0.3, "drawDur": 3.2,
+            "series": [{ "points": [1, 2.1, 3.4, 4.9, 6.7, 8.8, 11.4, 14.5, 18.3, 22.9, 28.5, 35.3, 43.5, 53.4, 65.4], "color": "#4FA36A", "area": true, "width": 8 }],
+            "xLabels": ["usia 24", "", "", "", "", "", "", "usia 31", "", "", "", "", "", "", "usia 39"] },
+          { "type": "pill", "x": 520, "y": 760, "text": "kecil di awal", "color": "#2B2A33", "size": 26, "at": "@kecil" },
+          { "type": "pill", "x": 1380, "y": 380, "text": "makin cepat membesar", "color": "#3F63A8", "size": 26, "at": "@makin" }
+        ]
+      },
+      {
+        "narration": "Ini empat hal yang perlu kamu ingat. Bayar dirimu dulu. Siapkan dana darurat. Investasi rutin di instrumen resmi. Dan naikkan setoran saat gaji naik.",
+        "bg": "white",
+        "elements": [
+          { "type": "checklist", "x": 960, "y": 540, "w": 1060, "title": "4 HAL YANG PERLU DIINGAT", "size": 36, "in": "fade",
+            "items": ["Bayar dirimu dulu, setiap gajian", "Dana darurat sebelum investasi", "Investasi rutin di instrumen resmi", "Naikkan setoran saat gaji naik"],
+            "steps": ["@bayar", "@siapkan", "@investasi", "@naikkan"] }
+        ]
+      },
+      {
+        "narration": "Itu tadi ceritanya. Sampai jumpa di cerita berikutnya.",
+        "bg": "sand",
+        "elements": [
+          { "type": "floor", "style": "wainscot", "y": 820, "in": "none" },
+          { "type": "shelf", "x": 1600, "y": 200, "in": "none" },
+          { "type": "text", "x": 960, "y": 220, "text": "Sampai jumpa!", "size": 80, "weight": 900, "display": true, "at": "@sampai", "in": "pop" },
+          { "type": "person", "x": 960, "y": 1060, "scale": 1.05, "mood": "grin", "pose": "wave", "in": "up" }
+        ]
+      }
+    ]
+  }
+}

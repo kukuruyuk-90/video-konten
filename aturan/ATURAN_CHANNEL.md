@@ -1,6 +1,9 @@
 # Aturan channel JAGO INVEST
 
-Alur per konten: narasi → voiceover dan SFX → video. Setiap tahap disetujui dulu ("Oke, lanjutkan" = lanjut ke tahap berikutnya).
+Alur per konten: narasi → voiceover dan SFX → video (plus thumbnail/cover dan deskripsi). Setiap tahap disetujui dulu ("Oke, lanjutkan" = lanjut ke tahap berikutnya).
+
+- Sebelum mulai konten berikutnya, sebutkan dulu **tanggal dan judulnya** (plus hook dan pasangan videonya), lalu tunggu persetujuan.
+- Jadwal lengkap ada di KALENDER_KONTEN.md.
 
 ## Narasi
 - Kalimat hook pertama harus menghentikan scroll dalam 3 detik.
@@ -16,12 +19,16 @@ Alur per konten: narasi → voiceover dan SFX → video. Setiap tahap disetujui 
 - Disclaimer selalu tampil: "Konten ini hanya edukasi, bukan ajakan atau rekomendasi investasi. Lakukan riset mandiri sebelum mengambil keputusan keuangan."
 - Brand "● JAGO INVEST" dengan titik biru, tanpa maskot.
 - Video panjang (16:9): brand di kiri atas sepanjang video, durasi minimal 8 menit.
-- Shorts: judul hanya di detik pertama, setelah itu hanya brand di atas.
+- Shorts: durasi 40–58 detik. Judul hanya di detik pertama, setelah itu hanya brand di atas.
+- Tokoh Shorts bergantian cowok/cewek (Raka, Sari, Dimas, …).
+- Shorts tambahan pukul 19.00 di hari video panjang (16 Des–13 Jan) diunggah silang ke YouTube, TikTok, dan Instagram, dengan caption per platform di deskripsi_shorts.txt.
 - Celengan selalu berupa "celengan ayam jago".
 - Tokoh dibedakan lewat aksesori dan rambut, bukan hanya warna baju. Narator (Fikri) bercerita sebagai orang ketiga, jadi tokoh cowok maupun cewek tetap cocok.
-- Teks CTA terakhir di layar: "Ceritakan Pengalaman mu" berwarna oranye.
+- Teks CTA terakhir di layar: "Ceritakan Pengalaman mu" berwarna **hitam** (mulai Shorts 27 Des; sebelumnya oranye).
 - Thumbnail: lihat ATURAN_THUMBNAIL.md.
 
 ## Teknis
 - VO: ElevenLabs, suara Fikri, model eleven_v4, 1 generasi. Tag [pause] dipakai, dan [warmly] sebelum CTA.
 - MP4 di-encode bersih sekali dengan +faststart. File dikirim sebagai lampiran.
+- Cek wajib tiap video final: jumlah paket ffprobe, decode penuh tanpa error, loudness sekitar −14 LUFS, urutan atom ftyp/moov/free/mdat, contact sheet.
+- Sistem pembuatan video (kode, template, pustaka SFX) ada di folder `sistem/`. Lihat sistem/README.md.
