@@ -20,7 +20,9 @@ Alur per konten: narasi → voiceover dan SFX → video (plus thumbnail/cover da
 - Brand "● JAGO INVEST" dengan titik biru, tanpa maskot.
 - Video panjang (16:9): brand di kiri atas sepanjang video, durasi minimal 8 menit.
 - Shorts: durasi 40–58 detik. Judul hanya di detik pertama, setelah itu hanya brand di atas.
-- Tokoh Shorts bergantian cowok/cewek (Raka, Sari, Dimas, …).
+- Tokoh Shorts bergantian cowok/cewek.
+- **Pola cerita video panjang: masa lalu → kembali ke masa sekarang.** Cerita dibuka dari masa lalu (mis. "Lima tahun lalu, aku…"), berjalan maju secara kronologis, lalu ditutup di masa sekarang dengan adegan/benda yang sama seperti pembuka.
+- **Nama tokoh cerita hanya dari daftar ini** (Shorts dan video panjang, termasuk tokoh pembanding): cowok **Gibran, Adit, Kevin**; cewek **Linda, Dina, Rani**. Nama lama (Raka, Sari, Dimas) tidak dipakai lagi. Narator "aku" tidak diberi nama.
 - Shorts tambahan pukul 19.00 di hari video panjang (16 Des–13 Jan) diunggah silang ke YouTube, TikTok, dan Instagram, dengan caption per platform di deskripsi_shorts.txt.
 - Celengan selalu berupa "celengan ayam jago".
 - Tokoh dibedakan lewat aksesori dan rambut, bukan hanya warna baju. Narator (Fikri) bercerita sebagai orang ketiga, jadi tokoh cowok maupun cewek tetap cocok.
