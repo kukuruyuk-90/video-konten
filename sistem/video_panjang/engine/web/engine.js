@@ -93,7 +93,7 @@
       inner.style.transform = a === 'bottom' ? 'translate(-50%,-100%)' : a === 'top-left' ? 'none' : a === 'top' ? 'translate(-50%,0)' : a === 'left' ? 'translate(0,-50%)' : a === 'right' ? 'translate(-100%,-50%)' : 'translate(-50%,-50%)';
       o.appendChild(inner);
       const isText = ['text', 'title_box', 'endcard'].includes(e.type);
-      const boil = e.boil ?? !isText;
+      const boil = false; // boil dimatikan total (permintaan pengguna)
       cam.appendChild(o);
       const P = r.pos || [pos(e.x, W), pos(e.y, H)];
       return {

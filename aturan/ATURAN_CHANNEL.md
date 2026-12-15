@@ -25,6 +25,9 @@ Alur per konten: narasi → voiceover dan SFX → video (plus thumbnail/cover da
 - Celengan selalu berupa "celengan ayam jago".
 - Tokoh dibedakan lewat aksesori dan rambut, bukan hanya warna baju. Narator (Fikri) bercerita sebagai orang ketiga, jadi tokoh cowok maupun cewek tetap cocok.
 - Teks CTA terakhir di layar: "Ceritakan Pengalaman mu" berwarna **hitam** (mulai Shorts 27 Des; sebelumnya oranye).
+- Shorts: tidak boleh ada layar kosong/sepi setelah hook. Detik 3–6 langsung masuk ke masalah, tokoh dan properti muncul bersamaan di awal adegan (dari data retensi TikTok Generasi Sandwich: penurunan terbesar di detik ke-5).
+- Shorts: detik pertama TIDAK boleh berupa layar judul yang diam. Judul tetap tampil di detik pertama, tetapi ditumpuk di atas visual hook yang sudah bergerak sejak frame pertama (tokoh + properti hook langsung beranimasi). Cover Shorts tetap dibuat terpisah (tidak terpengaruh). Dasar: data Generasi Sandwich, IG 40,7% langsung dilewati, TikTok turun terbesar di detik ke-5.
+- Efek "boil" (garis bergetar/bergelombang ala gambar tangan) dimatikan total di semua video (permintaan pengguna, 15 Des 2026, video 3 Jan). Di mesin render: `const boil = false` di engine/web/engine.js.
 - Thumbnail: lihat ATURAN_THUMBNAIL.md.
 
 ## Teknis
