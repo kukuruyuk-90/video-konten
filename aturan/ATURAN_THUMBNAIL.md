@@ -32,7 +32,7 @@ Claude memilih sendiri gaya thumbnail setiap episode, tanpa perlu diminta. Thumb
 | 27 Des (19.00) | Shorts: 3 hal yang bikin target 1 miliar gagal di tengah jalan | 2 (Angka raksasa) |
 | 30 Des (19.00) | Shorts: Ngontrak itu buang uang? Belum tentu | 3 (Versus: Sewa vs Bunga KPR) |
 | 1 Jan | Sisihkan 500 Ribu Sebulan Mulai Sekarang, 20 Tahun Lagi Jadi Segini | utama 3 (Versus: Cuma disimpan vs Diinvestasikan), alternatif 1 (POV) dan 3 (Versus: Mulai sekarang vs Telat 5 tahun) |
-| 3 Jan | Kenapa Resolusi Keuanganmu Selalu Gagal (dan Cara Bikin 2027 Berbeda), versi v2 Adit | utama 1 (Judul + tokoh: Gaji sama, tabungan beda jauh), alternatif 3 (Versus: Resolusi vs Sistem) dan 4 (Close-up: 5 TAHUN GAGAL NABUNG) |
+| 3 Jan | Kenapa Resolusi Keuanganmu Selalu Gagal (dan Cara Bikin 2027 Berbeda), versi v2 Adit | utama 1 (Judul + tokoh: Gaji Sama, Tapi Tabungan Berbeda?), alternatif 3 (Versus: Resolusi vs Sistem) dan 4 (Close-up: 5 TAHUN GAGAL NABUNG) |
 
 ## Catatan revisi
 - Saat thumbnail lama direvisi, teks judul thumbnail TIDAK diubah (kata-kata sama persis). Yang diubah hanya visualnya: gaya, tata letak, warna, dan ilustrasi.
