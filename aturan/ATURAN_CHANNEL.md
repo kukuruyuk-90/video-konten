@@ -35,6 +35,7 @@ Alur per konten: narasi → voiceover dan SFX → video (plus thumbnail/cover da
 
 ## Teknis
 - VO: ElevenLabs, suara Fikri, model eleven_v4, 1 generasi. Tag [pause] dipakai, dan [warmly] sebelum CTA.
+- **Tempo VO diperlambat 10% (mulai 3 Jan 2027):** setelah generate, setiap file VO diproses `atempo=0.9` (nada suara tetap), lalu timing kata dikali 1/0,9 sebelum build adegan. Berlaku untuk Shorts dan video panjang. Ingat durasi bertambah ±11%, jadi hitung panjang narasi dengan tempo ini (video panjang tetap ≥8 menit). Jeda sebelum CTA dicek ulang setelah perlambatan, tetap 1,2 detik.
 - MP4 di-encode bersih sekali dengan +faststart. File dikirim sebagai lampiran.
 - Cek wajib tiap video final: jumlah paket ffprobe, decode penuh tanpa error, loudness sekitar −14 LUFS, urutan atom ftyp/moov/free/mdat, contact sheet.
 - Sistem pembuatan video (kode, template, pustaka SFX) ada di folder `sistem/`. Lihat sistem/README.md.
