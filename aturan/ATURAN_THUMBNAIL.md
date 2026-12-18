@@ -33,9 +33,11 @@ Claude memilih sendiri gaya thumbnail setiap episode, tanpa perlu diminta. Thumb
 | 30 Des (19.00) | Shorts: Ngontrak itu buang uang? Belum tentu | 3 (Versus: Sewa vs Bunga KPR) |
 | 1 Jan | Sisihkan 500 Ribu Sebulan Mulai Sekarang, 20 Tahun Lagi Jadi Segini | utama 3 (Versus: Cuma disimpan vs Diinvestasikan), alternatif 1 (POV) dan 3 (Versus: Mulai sekarang vs Telat 5 tahun) |
 | 3 Jan | Kenapa Resolusi Keuanganmu Selalu Gagal (dan Cara Bikin 2027 Berbeda), versi v2 Adit | utama 1 (Judul + tokoh, varian isometrik: dua bilik kantor sama, brankas bawah lantai beda isi; "Gaji Sama, Tapi Tabungan Berbeda?"), alternatif 3 (Versus belah diagonal, teks kapital bergaris tepi) dan 4 (Close-up: 5 TAHUN GAGAL NABUNG) |
+| (belum dijadwalkan) | Kos-kosan Itu Passive Income? Ini Hitungan Jujurnya — "POV : Kamu Punya Kost Kosan" | utama 1 (varian gedung tampak depan, judul tengah atas), alternatif 3 (Diagonal) dan 4 (Close-up) |
 
 ## Catatan revisi
 - Saat thumbnail lama direvisi, teks judul thumbnail TIDAK diubah (kata-kata sama persis). Yang diubah hanya visualnya: gaya, tata letak, warna, dan ilustrasi.
 - Teks judul thumbnail paling banyak 2 warna (mis. hitam + kotak biru teks putih). Angka/label di ilustrasi tidak dihitung sebagai teks judul.
 - Varian yang disukai pengguna: (a) isometrik potongan ruangan + "rahasia" di bawah lantai, dengan title_box kiri (gaya 1); (b) belah diagonal dengan teks kapital bergaris tepi hitam, baris kiri-kanan sejajar dan satu ukuran (gaya 3).
+- Varian (c) yang disukai pengguna (18 Des 2026): judul 2 baris di tengah atas (baris 1 hitam, baris 2 merah + garis bawah merah, keduanya bergaris tepi putih), bangunan tampak depan (mis. gedung kos 2 lantai) memenuhi bawah. Latar putih, warna kalem: tembok abu muda, kendaraan satu warna, tanpa karakter. Kode: kos-kosan-pasif-income/thumbs/flat_kos.py.
 - Thumbnail isometrik: setiap jenis ruangan punya tema sendiri, jangan pakai warna dinding dan lantai yang sama untuk ruangan berbeda. Kamar/kos: lantai kayu, dinding biru pastel, karpet, lemari, kasur, lampu hias. Kantor: lantai karpet/keramik abu, dinding putih keabuan, meja kerja, sekat bilik. Warung: lantai semen/keramik krem, dinding kuning hangat, etalase/rak barang, tirai/kanopi. Tema ada di thumbs/iso2.py (THEMES).
