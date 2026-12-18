@@ -30,6 +30,14 @@ Alur per konten: narasi → voiceover dan SFX → video (plus thumbnail/cover da
 - Celengan selalu berupa "celengan ayam jago".
 - Tokoh dibedakan lewat aksesori dan rambut, bukan hanya warna baju. Narator (Fikri) bercerita sebagai orang ketiga, jadi tokoh cowok maupun cewek tetap cocok.
 - Teks CTA terakhir di layar: "Ceritakan Pengalaman mu" berwarna **hitam** (mulai Shorts 27 Des; sebelumnya oranye).
+- **Teknik retensi video panjang (mulai 18 Des 2026, menutup celah dari analisis channel Konglo, tetap dengan "kamu" dan bahasa bayi):**
+  1. Hook 3 detik tetap. Dalam 20 detik pertama tambahkan *janji kejutan* ("Di akhir video, aku tunjukkan …") dan janji itu WAJIB dibayar jelas menjelang akhir.
+  2. Isi disusun sebagai *jebakan/bagian bernomor* ("Jebakan pertama: …"). Tiap ±60–90 detik ada kalimat tegangan baru (hook ulang).
+  3. Satu *angka jangkar* per video ("Ingat angka ini…"), diulang minimal 3 kali di VO dan selalu tampil sama di layar.
+  4. Satu bagian *bantahan penonton* diucapkan dengan suara penonton ("Mungkin kamu berpikir, 'Tapi kan …'"), lalu dijawab dengan lembut.
+  5. Satu bagian *"biar adil"*: kapan pilihan yang dibahas justru tepat. Tidak ada yang dijatuhkan.
+  6. Sebelum CTA ada *kalimat tesis* satu baris yang mudah diingat.
+  7. Batasan tetap: maksimal satu istilah baru per segmen dan langsung dijelaskan; angka dibuka bertahap (satu angka baru per kalimat); tanpa perbandingan persen produk/instrumen tertentu; tanpa "tonton sampai habis" dan "sampai jumpa".
 - Shorts: tidak boleh ada layar kosong/sepi setelah hook. Detik 3–6 langsung masuk ke masalah, tokoh dan properti muncul bersamaan di awal adegan (dari data retensi TikTok Generasi Sandwich: penurunan terbesar di detik ke-5).
 - Shorts: detik pertama TIDAK boleh berupa layar judul yang diam. Judul tetap tampil di detik pertama, tetapi ditumpuk di atas visual hook yang sudah bergerak sejak frame pertama (tokoh + properti hook langsung beranimasi). Cover Shorts tetap dibuat terpisah (tidak terpengaruh). Dasar: data Generasi Sandwich, IG 40,7% langsung dilewati, TikTok turun terbesar di detik ke-5.
 - Efek "boil" (garis bergetar/bergelombang ala gambar tangan) dimatikan total di semua video (permintaan pengguna, 15 Des 2026, video 3 Jan). Di mesin render: `const boil = false` di engine/web/engine.js.
